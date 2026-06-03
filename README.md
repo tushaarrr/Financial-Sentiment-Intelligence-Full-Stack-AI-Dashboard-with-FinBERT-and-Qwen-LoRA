@@ -269,7 +269,7 @@ engineer, ML engineer, and forward deployed engineer roles.
 - Add OpenAI-based summarization over model comparison results.
 - Add authentication for saved analyses and team workflows.
 
-## Resume Summary
+## Summary
 
 Built a full-stack financial sentiment intelligence platform using React,
 TypeScript, FastAPI, FinBERT, DistilBERT, and Qwen2.5 LoRA, enabling users to
