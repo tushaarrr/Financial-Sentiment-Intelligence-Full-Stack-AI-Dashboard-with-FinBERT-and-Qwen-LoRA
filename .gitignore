@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+venv2/
+.venv/
+
+# Data and model artifacts
+outputs/
+data/FinancialPhraseBank/*
+!data/FinancialPhraseBank/README.txt
+!data/FinancialPhraseBank/License.txt
+data/all-data.csv
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,159 @@
+text,true_label,pred_label,confidence,correct,confusion_pair
+Finnish mobile operator DNA will function as a subcontractor to Maingate and will be responsible for telecommunications connections .,positive,neutral,0.9916,False,positive → neutral
+"The terms of the financing were approved by the Annual General Meeting of the Company held on June 30 , 2010 .",positive,neutral,0.9901,False,positive → neutral
+This bold spinning 360 red fabric design is set beautifully on Ercols Napoli sofa .,positive,neutral,0.9896,False,positive → neutral
+"Jobs will not be transferred from Finland , however .",positive,neutral,0.9886,False,positive → neutral
+The shopping center will have a prime location right next to the Myllypuro metro station .,positive,neutral,0.9882,False,positive → neutral
+It will combine and renew the contents and functionality of the current systems for funding and online service as well as their maintenance .,positive,neutral,0.9871,False,positive → neutral
+The company also expects to sell its products in other Russian region .,positive,neutral,0.9862,False,positive → neutral
+The StoneGate UTM solution offers protection against inbound and outbound attacks .,positive,neutral,0.9861,False,positive → neutral
+"Finnish power supply solutions and systems provider Efore Oyj said its net loss widened to 3.2 mln euro $ 4.2 mln for the first quarter of fiscal 2006-2007 ending October 31 , 2007 from 900,000 euro $ 1.2 mln for the same period of fiscal 2005-06 .",negative,positive,0.9857,False,negative → positive
+TietoEnator signed an agreement to acquire Indian research and development ( R&D ) services provider and turnkey software solutions developer Fortuna Technologies Pvt. Ltd. for 21 mln euro ( $ 30.3 mln ) in September 2007 .,neutral,positive,0.9841,False,neutral → positive
+"Neste Oil extended yesterday 's gains and put on 0.49 pct to 22.72 eur , while utility Fortum shed 1.14 pct to 20.76 eur .",neutral,positive,0.9838,False,neutral → positive
+"According to preliminary information by the Finnish Forest Industries Federation , imports of roundwood to Finland increased to about 20 million m3 in 2005 , representing an increase of 15 % from 2004 .",neutral,positive,0.9831,False,neutral → positive
+Finnish food industry companies HK Ruokatalo and Atria will form a joint venture company called L+Ænsi-Kalkkuna to produce turkey meat .,positive,neutral,0.9811,False,positive → neutral
+The reduction notice applied to 17 people .,negative,neutral,0.9803,False,negative → neutral
+A new Kveyt light variety of Suomalainen Pekoni marketed under the Atria brand name is now available to consumers in Finland .,positive,neutral,0.9801,False,positive → neutral
+"In addition , Lehdentekijat Oy will start producing a new membership magazine , Viisas Raha ( Wise Money ) for the Association .",positive,neutral,0.9785,False,positive → neutral
+"According to the Latvian business register , Uponor Latvia closed in red with LVL 99,000 EUR 139,538.17 USD 194,556.48 on turnover of LVL 2.346 mn for 2009 .",negative,neutral,0.9776,False,negative → neutral
+"Previously , EB delivered a custom solution for LG Electronics and now is making it commercially available for other mobile terminal vendors as well as to wireless operators .",positive,neutral,0.9757,False,positive → neutral
+Temporary layoffs in these units have already started .,neutral,negative,0.9746,False,neutral → negative
+"Garmin fell 4.5 percent to $ 34.53 at 1:33 p.m. in New York , while Google slid 0.7 percent at $ 576.50 .",neutral,negative,0.9741,False,neutral → negative
+"Among other industrial stocks , Metso added 0.53 pct to 40.04 eur , Wartsila B was down 0.77 pct at 47.87 eur and Rautaruukki K was 1.08 pct lower at 37.56 eur .",neutral,negative,0.9737,False,neutral → negative
+"The company said that it will supply the WCDMA 3G-HSPA radio network , including the modular , high capacity Nokia Flexi WCDMA base station in East Java , Bali , Sumatra and Batam .",positive,neutral,0.972,False,positive → neutral
+"In Sweden , Gallerix accumulated SEK denominated sales were down 1 % and EUR denominated sales were up 11 % .",neutral,negative,0.9719,False,neutral → negative
+"( ADP News ) - Nov 3 , 2008 - Finnish cargo handling systems and services company Cargotec Oyj ( OMX : CGCBV ) said today that it acquired 80 % stakes in Italian service companies CVS Technoports Srl and CVS Service Srl from Italian handli",positive,neutral,0.9705,False,positive → neutral
+"The transaction doubles Tecnomens workforse , and adds a fourth to their net sales .",positive,neutral,0.9698,False,positive → neutral
+Sales were down 14 per cent in Finland and up 27 per cent abroad where sales were lifted by the strong growth in sales in Russia and Lithuania .,neutral,negative,0.9693,False,neutral → negative
+"Brazilian non-profit interbank Camara Interbancaria de Pagamentos CIP has acquired solutions from US business integration solutions provider Sterling Commerce , the latter company said in a statement .",positive,neutral,0.9673,False,positive → neutral
+"Even so , Tulikivi emissions are well below some of the strictest state standards including Washington and Colorado .",neutral,negative,0.9668,False,neutral → negative
+The agreement with JM is one in a series of contracts that TeliaSonera has signed in recent months with residential construction and real estate management companies in Sweden .,neutral,positive,0.9667,False,neutral → positive
+"As a result of the cancellation , the maximum increase of Citycon 's share capital on the basis of the convertible bonds decreased from EUR 23,383,927.80 to EUR 22,901,784.75 .",neutral,negative,0.9665,False,neutral → negative
+"Loudeye Corp. , up $ 2.56 at $ 4.33 Nokia Corp. , down 10 cents at $ 19.46 Nokia agreed to buy the digital music distributor for $ 60 million .",neutral,negative,0.964,False,neutral → negative
+"At 10.58 am , Outokumpu declined 2.74 pct to 24.87 eur , while the OMX Helsinki 25 was 0.55 pct higher at 2,825.14 and the OMX Helsinki added 0.64 pct to 9,386.89 .",neutral,negative,0.9626,False,neutral → negative
+"Instead , Elcoteq has signed a non-binding Letter of Intent with another Asian strategic investor .",positive,neutral,0.9624,False,positive → neutral
+Calls to the switchboard and directory services have decreased significantly since our employees now have up-to-date contact information from all their colleagues and customers on their phone and can place the call directly .,neutral,negative,0.9619,False,neutral → negative
+"According to Chairman Michael Hornborg , the organizations has merely criticised Raisio 's weak performance .",neutral,negative,0.9613,False,neutral → negative
+"Stockmann and Swedish sector company AB Lindex entered into an agreement on September 30 , 2007 , whereby Stockmann , or a wholly-owned subsidiary of it , will make a public tender offer for all of Lindex 's issued shares .",positive,neutral,0.9584,False,positive → neutral
+"Pretax loss totalled EUR 49.9 mn , compared to a loss of EUR 15.4 mn in the corresponding period in 2008 .",negative,positive,0.9579,False,negative → positive
+We are also pleased to welcome the new employees to Tieto . ',neutral,positive,0.9547,False,neutral → positive
+"Aspo 's strong company brands - ESL Shipping , Leipurin , Telko and Kaukomarkkinat - aim to be the market leaders in their sectors .",neutral,positive,0.9526,False,neutral → positive
+It said Comptel delivers reliable provisioning and activation solutions which improve fulfilment processes for operators .,neutral,positive,0.952,False,neutral → positive
+High winds also toppled three semi-trailers on I-15 north of Barstow .,neutral,negative,0.9518,False,neutral → negative
+The members of the management team will contribute to the adjustment measures with temporary salary cut of 5 % .,positive,neutral,0.9477,False,positive → neutral
+"Talvik says the relocation of application programs on servers will continue , while HP servers were approved because of HP supplying a tailor-made solution to Elisa .",neutral,positive,0.9446,False,neutral → positive
+The board further said the company omitted to tender for a substantial part of the works and as such they had rightfully been found non-responsive by the evaluation team .,neutral,negative,0.9431,False,neutral → negative
+"Markets had been expecting a poor performance , and the company 's stock was up 6 percent at  x20ac 23.89 US$ 33.84 in early afternoon trading in Helsinki .",positive,negative,0.941,False,positive → negative
+`` The sale of the oxygen measurement business strengthens our goal to focus on our chosen market segments .,neutral,positive,0.9407,False,neutral → positive
+"Finnish Neste Oil that was previously on the list , has fallen off the list completely .",neutral,negative,0.9397,False,neutral → negative
+"Technopolis has Finnish operations in Oulu , Vantaa , Espoo , Lappeenranta , Jyvaskyla and Tampere and is also preparing to expand its operations to Russia .",neutral,positive,0.9395,False,neutral → positive
+"Viking Line has also been forced to alter its timetable so that ferries traveling from Stockholm to Helsinki , Finland , only depart at night .",neutral,negative,0.9387,False,neutral → negative
+The contract was signed in August with Papua New Guinea-based Lihir Gold Ltd ASX : LGL .,positive,neutral,0.9381,False,positive → neutral
+"It currently employs about 750 people and expects headcount to reach 1,000 by end of 2007 .",positive,neutral,0.9379,False,positive → neutral
+ASSA ABLOY Kaupthing Bank gave a ` neutral ' recommendation and a share price target of 174 crowns $ 24.7 - 19 euro on Swedish lock maker Assa Abloy AB .,neutral,positive,0.9364,False,neutral → positive
+Operating profit totaled EUR 17.7 mn compared to EUR 17.6 mn in the corresponding period in 2007 .,positive,negative,0.936,False,positive → negative
+Finnish home decoration and arts and crafts retailer Tiimari Plc ( OMX Helsinki : TII1V ) reported on Monday ( 18 August ) an operating loss of EUR3 .3 m on net sales of EUR33 .9 m for the period January-June 2008 .,neutral,negative,0.9354,False,neutral → negative
+"We went to the market with yield guidance of the 7.25 % area , which gave us the flexibility to go up or down by 1-8th .",neutral,positive,0.9352,False,neutral → positive
+"The highest growth would be in China , while weakening demand would continue in North America , UPM said .",neutral,positive,0.9296,False,neutral → positive
+"In the Asia-Pacific region , Visa Wave is available in Malaysia , Taiwan and South Korea and will be expanded to Japan and Southeast Asia this year , Jung added .",positive,neutral,0.9274,False,positive → neutral
+"Rautakesko 's business operations in Norway and Russia , acquired in July 2005 , are included in the figures of the comparable period , impacting sales growth starting from August .",neutral,positive,0.9226,False,neutral → positive
+"The two companies will also partner in further developing Raiso 's cholesterol lowering brand , Benecol .",positive,neutral,0.9217,False,positive → neutral
+"At the end of the review period , Nordic Aluminium 's order book stood at EUR 8.77 mn compared to EUR 7.04 in 2005 .",positive,negative,0.9215,False,positive → negative
+`` The Government has had a very professional approach in assessing the offer .,positive,neutral,0.9196,False,positive → neutral
+"Among paper issues , Stora Enso R was little changed -- up 0.08 pct at 12.03 eur , UPM-Kymmene was 0.48 pct higher at 18.77 eur and M-real B added 0.50 pct to 3.99 eur .",neutral,positive,0.9193,False,neutral → positive
+"Nokia will continue to invest in future development of Qt for the benefit of all users , both Commercial and LGPL .",positive,neutral,0.9175,False,positive → neutral
+"wins 98 % acceptance 23 December 2009 - Finnish industrial machinery company Metso Oyj ( HEL : MEO1V ) said today it will complete its takeover offer for textile company Tamfelt Oyj Abp ( HEL : TAFKS ) , after acquiring 98 % of its shares and votes .",neutral,positive,0.9144,False,neutral → positive
+"MANAVIGATOR-September 7 , 2010-Kemira unveils Indian JV with IVRCL Finnish chemicals group Kemira ( HEL : KRA1V ) on Tuesday announced it has inked a deal to form a joint venture in India with local construction firm IVRCL Infrastructure and Projects Ltd ( BOM :530773 ) .",positive,neutral,0.9102,False,positive → neutral
+"It 's even a little bit higher than Yara 's multiples on itself , ' an analyst in Helsinki said .",neutral,positive,0.9078,False,neutral → positive
+"` For Nordea , moving into the new headquarters signifies the beginning of a new era .",positive,neutral,0.9077,False,positive → neutral
+"In the end of 2006 , the number of outlets will rise to 60-70 .",positive,neutral,0.9042,False,positive → neutral
+Sales fell abroad but increased in Finland .,neutral,negative,0.9028,False,neutral → negative
+"Following the impact , the Altima hit a utility pole , causing a live electric line to fall onto the roadway .",neutral,negative,0.9024,False,neutral → negative
+"In China , Finnish Kone that provides elevators , escalators , and solutions for modernisation and maintenance will build 342 escalators that will be installed in a high-speed railway section between Beijing and Shanghai in a 1.5 years ' time .",positive,neutral,0.8967,False,positive → neutral
+"The acquisition is part of Suomen Helasto 's strategy to expand the LukkoExpert Security chain , Suomen Helasto CEO Kimmo Uusimaki said .",neutral,positive,0.896,False,neutral → positive
+A tinyurl link takes users to a scamming site promising that users can earn thousands of dollars by becoming a Google ( NASDAQ : GOOG ) Cash advertiser .,negative,neutral,0.8955,False,negative → neutral
+Ruukki is restructuring commercial and industrial construction operations in pursuit of permanent improvements whilst adjusting operations to market conditions .,neutral,positive,0.8949,False,neutral → positive
+Rosen was cautious about being too optimistic inregard to the second half of the year .,neutral,negative,0.8893,False,neutral → negative
+"On the basis of competitive bidding OOO Kitai Stroi , the Russian subsidiary of China State Construction Engineering Corporation , a construction company owned by China State , has been selected as the main constructor .",neutral,positive,0.8872,False,neutral → positive
+"DnB Nord of Norway is the `` most likely Nordic buyer '' for Citadele , while Nordea would be a `` good strategic fit '' , according to the document published by Pietiek .",neutral,positive,0.8829,False,neutral → positive
+About Nokia Nokia is a pioneer in mobile telecommunications and the world 's leading maker of mobile devices .,positive,neutral,0.8771,False,positive → neutral
+"The core of Solidium 's investment strategy is proper , value enhancing asset management of the current holdings .",positive,neutral,0.8746,False,positive → neutral
+"Tectia Corporation HEL : TEC1V , a provider of real-time security solutions , today announced that it has appointed LAN2LAN , a provider of IT services in the UK , to distribute its data security and manage file transfer software .",positive,neutral,0.8745,False,positive → neutral
+"A maximum of 20 employees , who work in Karttakeskus and are responsible for producing Geographic Information Services , will be affected , the company added .",neutral,negative,0.874,False,neutral → negative
+"` It is a testament to the quality of our LTE solution and our commitment to the Japanese market ' , he added .",neutral,positive,0.8656,False,neutral → positive
+"With the second phase of the new Innova building , Tecnopolis presence in Jyvaskyla will increase to a total of approximately 62,000 floor square meters .",neutral,positive,0.8641,False,neutral → positive
+Less than ten people will face pension agreements .,neutral,negative,0.8585,False,neutral → negative
+"Because expenditures must be justified to pass budget approval hurdles , we believe our RoP model can help make it easier for IT and IT security practitioners to make the business case for acquiring enabling security technologies and related control activities .",neutral,positive,0.8566,False,neutral → positive
+Finnish Talvivaara Mining Co HEL : TLV1V said Thursday it had picked BofA Merrill Lynch and JPMorgan NYSE : JPM as joint bookrunners of its planned issue of convertible notes worth up to EUR250m USD332m .,neutral,positive,0.8503,False,neutral → positive
+"Finnish engineering and technology company Metso Oyj said on May 27 , 2008 it completed the acquisition of paper machinery technology from Japanese engineering company Mitsubishi Heavy Industries ( MHI ) for an undisclosed sum .",positive,neutral,0.8469,False,positive → neutral
+"Ixonos estimates that it will hire 20 specialists in mechanical engineering , electronics design , and R&D for its new unit in Jyvaeskylae by the end of 2009 .",positive,neutral,0.8459,False,positive → neutral
+"The Americas represents 25 % of Gemalto 's billing , and Latin America is one of the fastest growing regions for the company .",neutral,positive,0.8453,False,neutral → positive
+"The GeoSolutions technology will leverage Benefon 's GPS solutions by providing Location Based Search Technology , a Communities Platform , location relevant multimedia content and a new and powerful commercial model .",positive,neutral,0.8446,False,positive → neutral
+`` Rapala is excited to be partnering with RBFF and other industry leaders on this holiday promotion . '',neutral,positive,0.8419,False,neutral → positive
+"When cruising , the revs fall as less engine output is required .",neutral,negative,0.8369,False,neutral → negative
+"- So , the sales growth of cars considerably influence on the tires market '' .",neutral,positive,0.8278,False,neutral → positive
+"`` We will continue to make it easier for users to explore services on their handsets and will work towards bringing Internet to a wider range of devices including mid and low-end devices , '' said Kallasvuo .",neutral,positive,0.8199,False,neutral → positive
+Sony Ericsson and Nokia dominated the list of best-selling handsets with five models each .,positive,neutral,0.8178,False,positive → neutral
+"Finnish property investor Sponda said it has agreed a 100 mln eur , five-year mln credit facility with Swedbank and a 50 mln eur , seven-year facility with OKO Bank .",neutral,positive,0.815,False,neutral → positive
+The company admits that 36 months is a relatively short time when operating in Russia .,neutral,negative,0.8099,False,neutral → negative
+The purpose of this action is to ensure company 's cost effectiveness this year and in the near future .,positive,neutral,0.8065,False,positive → neutral
+"( ADPnews ) - Dec 30 , 2009 - Finnish investment group Neomarkka Oyj ( HEL : NEMBV ) said today that it will furlough employee in its unit Reka Cables Ltd for less than 90 days , starting in January 2010 .",neutral,negative,0.8046,False,neutral → negative
+The ore body is sufficient to support anticipated production for at least 46 years .,neutral,positive,0.8044,False,neutral → positive
+Componenta increased its stake in Turkish steel company Doktas Dokumculuk Ticaret ve Sanayi A.S. to 92.6 pct stake in March 2007 .,positive,neutral,0.8002,False,positive → neutral
+"The divestment is in line with the company 's plans to focus on selected growth segments and streamline corporate structure , the company explained .",positive,neutral,0.799,False,positive → neutral
+26 November 2010 - Finnish sports-equipment maker Amer Sports Oyj ( HEL : AMEAS ) said today it has obtained a EUR30m Schuldschein note loan from a pool of international investors .,neutral,positive,0.7848,False,neutral → positive
+Certain shareholders have irrevocably agreed to vote in favor of the bond issue .,positive,neutral,0.7773,False,positive → neutral
+"Key shareholders of Finnish IT services provider TietoEnator Oyj on Friday rejected a hostile EUR1 .08 billion $ 1.67 billion offer from buyout shop Nordic Capital , giving new life to a possible counter offer from Blackstone Group LP and Norwegian telecom Telenor ASA .",positive,negative,0.7631,False,positive → negative
+"The decision to sell a share in Lenenergo was reached in line with Fortum 's strategic plans to invest mainly in generating assets in Russia , while Lenenergo is a grid company , the press release said .",positive,neutral,0.763,False,positive → neutral
+"Laavainen said Benecol was well known in Europe and the US , where it had been in the market for 15 years .",neutral,positive,0.7611,False,neutral → positive
+The concept enables a commercially affordable way to manufacture high-quality TCO coated glass for the solar industry .,positive,neutral,0.7607,False,positive → neutral
+"He found him again , however , after the driver was involved in a two-car accident .",neutral,negative,0.7552,False,neutral → negative
+"Xerox and Stora Enso have teamed up to tailor the iGen3 to the short-run , on-demand packaging market .",positive,neutral,0.7545,False,positive → neutral
+Finnish Ahlstrom Corporation has ordered key production equipment for a new glass nonwovens production line at its Russian Tver Mill from Finnish Vaahto Pulp & Paper Machinery ( that is part of Vaahto Group ) .,positive,neutral,0.7496,False,positive → neutral
+The newly created position has been established to strengthen Amer Sports ' management in strategic planning and execution .,positive,neutral,0.7492,False,positive → neutral
+"Outokumpu 's steel mill in Tornio , in Finland , is the suspected source .",negative,neutral,0.7445,False,negative → neutral
+"Only L+Ænnen Tehtaat showed a loss , but it has only recently started streamlining measures .",neutral,negative,0.7443,False,neutral → negative
+"Aldata Solution Oyj Thomas Hoyer CFO More information : Aldata Solution Oyj , Thomas Hoyer , CFO , tel. +358 45 670 0491 Aldata in brief Aldata Solution is one of the global leaders in supply chain software for retail , wholesale and logistics companies .",neutral,positive,0.7362,False,neutral → positive
+"The repo rate will gradually reach 2 % at the end of 2010 , according to Nordea 's Economic Outlook .",neutral,positive,0.736,False,neutral → positive
+"Via the plant , the Belgian company will feed 8.4 MW of electricity into the distribution grid and will be able to deliver up to 14 MW of heat .",neutral,positive,0.7328,False,neutral → positive
+"Dubai Nokia has announced the launch of `` Comes with Music '' , its ground-breaking service which introduces a new way for people to enjoy music .",positive,neutral,0.7295,False,positive → neutral
+16 February 2011 - Finnish industrial machinery company Metso Oyj ( HEL : MEO1V ) said today it will deliver minerals processing equipment and basic engineering to Canadian miner Northland Resources ( OSL : NAUR ) ( TSE : NAU ) .,positive,neutral,0.7195,False,positive → neutral
+"When open next year , it will be the largest facility in the world to produce diesel fuel from renewable feedstock such as palm oil and animal fat .",positive,neutral,0.7157,False,positive → neutral
+Net profit was 35.5 mln compared with 29.8 mln .,positive,negative,0.7145,False,positive → negative
+"Pearl Plaza LLC , the joint venture of SRV and Shanghai Industrial Investment Holdings Co Ltd , has concluded the investment decision on construction of the first phase of the shopping center in Saint Petersburg , Russia .",positive,neutral,0.7113,False,positive → neutral
+Paper maker Stora Enso Oyj said Friday it has been acquitted of charges that it participated in a paper price-fixing conspiracy in the United States .,positive,negative,0.695,False,positive → negative
+"shock phase ' , consumers have once again started to plan and implement building projects .",neutral,positive,0.6907,False,neutral → positive
+Return on investment was 16.6 % compared to 15.8 % in 2004 .,positive,negative,0.6834,False,positive → negative
+Airbus has 100 firm orders for the A350 and 89 nonbinding commitments .,positive,neutral,0.6795,False,positive → neutral
+We have made long-term investments in developing the system 's implementation model .,neutral,positive,0.6782,False,neutral → positive
+"Due to rapid expansion , the market share of Tallink in terms of passenger carriage through Tallinna Sadam Port of Tallinn totaled 55 percent in November against 45.7 percent in November 2005 .",positive,negative,0.6697,False,positive → negative
+The vessels are the largest and fastest ropax vessels in the world that will be built by Fincantieri .,neutral,positive,0.6697,False,neutral → positive
+"`` There 's the issue of thieves stealing them from building sites , '' said Mr Smith .",negative,neutral,0.6364,False,negative → neutral
+The plant would use palm oil certified by the Roundtable on Sustainable Palm Oil ( RSPO ) .,neutral,positive,0.6328,False,neutral → positive
+"The CL51 is designed to measure cloud base height and vertical visibility in all weather conditions , which makes it an ideal instrument for meteorological applications that rely on reliable cloud height detection .",positive,neutral,0.6259,False,positive → neutral
+"`` This transaction supports Huhtamaki 's strategic review of rigid plastic consumer goods operations '' , says Huhtam+Æki Oyj 's CEO Jukka Moisio .",neutral,positive,0.6252,False,neutral → positive
+"According to Olvi , the company is already negotiating new agreements .",neutral,positive,0.6217,False,neutral → positive
+26 January 2011 - Finnish software solutions provider Basware ( HEL : BAS1V ) said yesterday it adjusted its strategy and goals for the next four years with focus on international growth mainly via acquisitions .,neutral,positive,0.6206,False,neutral → positive
+"Biohit , Inc. , has expanded its mLINE Family of Pipettors with the addition of the NEW 1-10 ml volume range .",neutral,positive,0.6189,False,neutral → positive
+The recent troubles simply make NETeller cheaper .,negative,positive,0.615,False,negative → positive
+"To choose BasWare as the tools for our Financial Service seemed like a natural continuation of our cooperation '' , says Tommi Leskinen , Financial Applications Manager , Neste Oil Corporation .",neutral,positive,0.6124,False,neutral → positive
+18 January 2010 - Finnish IT consultancy Trainers ' House Oyj HEL : TRH1V said last Friday it resolved to issue a EUR5m hybrid bond to domestic investors in a bid to strengthen its capital structure .,positive,neutral,0.6108,False,positive → neutral
+One of the challenges in the oil production in the North Sea is scale formation that can plug pipelines and halt production .,negative,neutral,0.6007,False,negative → neutral
+"Poyry Energy GmbH is Austria 's leading engineering and consulting company in the energy , infrastructure and environment sector , owned by Poyry Plc. and the Austrian Verbund AG .",neutral,positive,0.5948,False,neutral → positive
+"As part of the reorganisation measures that will take place in spring 2006 , Tamglass Finton will start personnel negotiations that will affect its entire staff of 33 .",negative,neutral,0.5902,False,negative → neutral
+"The prosecutor is also demanding Outokumpu pay a fine of EUR 800,000 at most .",negative,neutral,0.5823,False,negative → neutral
+"When this investment is in place , Atria plans to expand into the Moscow market .",neutral,positive,0.5807,False,neutral → positive
+The company is also featured in the Ethibel Pioneer Investment Register and included in Innovest 's Global 100 list of the world 's most sustainable corporations .,positive,neutral,0.5733,False,positive → neutral
+The company intends to raise production capacity in 2006 .,positive,neutral,0.5569,False,positive → neutral
+"Cargotec 's brands , Hiab , Kalmar and MacGREGOR , are global market leaders in their fields and their solutions are used on land and at sea - wherever cargo is on the move .",neutral,positive,0.5496,False,neutral → positive
+It is estimated that the consolidated turnover of Kausta Guder will reach Lt 53mn US$ 22.53 mn EUR 15.35 mn in 2007 .,neutral,positive,0.5464,False,neutral → positive
+"Vacon aims to establish its presence in the solar energy business in various parts of the world towards the end of 2010 , said Olli Teva , marketing director renewable energy applications .",neutral,positive,0.5419,False,neutral → positive
+This combined with foreign investments creates interesting opportunities for Solteq .,positive,neutral,0.5408,False,positive → neutral
+Small investors have voiced fears that the shares will end up with risk investors .,negative,neutral,0.5403,False,negative → neutral
+Mformation provides enhanced management of these applications by enabling configuration and control throughout their lifecycle .,neutral,positive,0.5359,False,neutral → positive
+"Finnish energy company Fortum Oyj said on November 13 , 2007 it was granted an environmental permit to build a biofuel-fired combined heat and power CHP plant in Vartan harbor in eastern Stockholm .",positive,neutral,0.5309,False,positive → neutral
+The company says it is difficult to estimate the market situation for the whole year 2009 .,neutral,negative,0.5248,False,neutral → negative
+TomTom has given assurances that it will continue to sell maps to competitors if it wins EU approval .,positive,neutral,0.5187,False,positive → neutral
+"According to Swedish authorities , traces of the very toxic osmium tetroxide have been found on the coast of Per+Æmeri , the Northernmost part of the Gulf of Bothnia .",negative,neutral,0.5167,False,negative → neutral
+The compnay also said that it would lower the price of development projects by about one third compared with last November .,neutral,negative,0.5055,False,neutral → negative
+"The effect may remain short-lived , however .",neutral,negative,0.5028,False,neutral → negative
